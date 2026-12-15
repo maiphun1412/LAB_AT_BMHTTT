@@ -1,0 +1,4 @@
+scapy>=2.6,<3
+requests>=2.32,<3
+psutil>=6,<8
+python-telegram-bot>=21,<23
