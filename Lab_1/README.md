@@ -1,28 +1,8 @@
-# LAB 1 – BẮT GÓI TIN TELNET VÀ SSH BẰNG WIRESHARK
+# LAB 1 – Mã hóa đối xứng cổ điển
 
-## 1. Mục tiêu
-- Tìm hiểu cách hoạt động của giao thức Telnet và SSH.
-- Sử dụng Wireshark để bắt và phân tích gói tin.
-- So sánh mức độ bảo mật giữa Telnet và SSH.
-
-## 2. Môi trường thực hành
-- **Phần mềm máy ảo:** VMware Workstation Pro.
-- **Windows 11:** Máy Client, sử dụng PuTTY và Wireshark.
-- **Ubuntu Linux:** Máy Server, cấu hình dịch vụ Telnet và SSH.
-- **Mạng:** Host-only, kết hợp NAT để cài đặt phần mềm.
-
-## 3. Nội dung thực hiện
-- Thiết lập mạng và kiểm tra kết nối giữa hai máy ảo.
-- Cài đặt và cấu hình Telnet Server trên Ubuntu.
-- Sử dụng PuTTY để kết nối từ Windows đến Ubuntu.
-- Bắt và phân tích lưu lượng Telnet, SSH bằng Wireshark.
-- Tìm hiểu phương thức xác thực SSH bằng Public Key.
-
-## 4. Kết quả
-- Thiết lập được môi trường thực hành trên VMware.
-- Sử dụng Wireshark để quan sát các gói tin truyền qua mạng.
-- Nhận thấy Telnet không mã hóa dữ liệu truyền, trong khi SSH bảo vệ nội dung phiên bằng mã hóa.
-- Hiểu rõ hơn sự khác biệt về bảo mật giữa hai giao thức.
-
-## 5. Kết luận
-Qua bài thực hành, em hiểu được cách sử dụng Wireshark để phân tích lưu lượng mạng và nhận thấy SSH an toàn hơn Telnet khi sử dụng để quản trị hệ thống từ xa.
+- **Tên bài thực hành:** Lab 1 – Mã hóa đối xứng cổ điển (Java Swing – Maven – SQL Server)
+- **Mục tiêu:** Cài đặt và kiểm thử các thuật toán mã hóa cổ điển kết hợp lưu trữ lịch sử trên SQL Server.
+- **Nội dung đã thực hiện:** Xây dựng project Maven LAB1_MaHoaCoDien (package week_01), cài đặt 6 thuật toán (Caesar, Vigenère, Rail Fence, Playfair, Transposition, Autokey) và form tổng hợp CipherTongHop kèm chức năng phân tích tấn công AttackDemos.
+- **Công nghệ/công cụ:** Java 17+, Maven, Java Swing (NetBeans GUI Builder), Microsoft SQL Server (mssql-jdbc).
+- **Kết quả đạt được:** Hoàn thiện giao diện mã hóa/giải mã, lưu lịch sử SQL Server (rm_KetNoiSQL, rm_LichSu) và báo cáo Word đầy đủ.
+- **Hướng dẫn chạy:** Mở thư mục LAB1_MaHoaCoDien bằng NetBeans hoặc chạy mvn compile exec:java.
