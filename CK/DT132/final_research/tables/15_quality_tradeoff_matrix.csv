@@ -1,0 +1,5 @@
+﻿mo_hinh,vai_tro,mean_freshness_top100,unique_host_top100,unique_host_top500,online_ratio_top100,tags_coverage_top100,actual_top20_vt_supported,elapsed_sec,peak_ram_mb
+S0_Baseline,Baseline (Freshness Only),0.991244,37,237,0.88,0.76,19/20,0.7739,48.84
+S1_Balanced,Baseline (Weighted Scoring),0.984423,26,96,1.0,1.0,20/20,0.7681,48.83
+M1_Entropy_TOPSIS,Main Proposed Method (Entropy + TOPSIS),0.987073,26,240,1.0,1.0,20/20,0.8957,59.37
+M2_Diversity_Cap2,Extended Variant (M1 + Diversity Cap=2),0.977394,82,358,1.0,0.59,19/20,0.9649,59.37

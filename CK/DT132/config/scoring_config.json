@@ -1,0 +1,27 @@
+{
+  "experiment_name": "DT132_URLhaus_Freshness_Actionability",
+  "reference_time_mode": "snapshot_utc",
+  "freshness_half_life_days": 7.0,
+  "weights": {
+    "freshness": 0.50,
+    "status": 0.30,
+    "tags": 0.10,
+    "provenance": 0.10
+  },
+  "status_scores": {
+    "online": 1.0,
+    "offline": 0.2,
+    "unknown": 0.0
+  },
+  "tags_scoring": {
+    "multi_tag_min_count": 2,
+    "multi_tag_score": 1.0,
+    "single_tag_score": 0.7,
+    "no_tag_score": 0.0
+  },
+  "provenance_scoring": {
+    "has_reporter_weight": 0.4,
+    "has_urlhaus_link_weight": 0.3,
+    "has_threat_weight": 0.3
+  }
+}

@@ -1,0 +1,6 @@
+﻿,freshness_score,status_score,tags_score,has_last_online,provenance_score
+freshness_score,1.0,0.131829,0.01739,0.100042,0.0
+status_score,0.131829,1.0,0.360607,0.26343,0.0
+tags_score,0.01739,0.360607,1.0,0.129511,0.0
+has_last_online,0.100042,0.26343,0.129511,1.0,0.0
+provenance_score,0.0,0.0,0.0,0.0,0.0

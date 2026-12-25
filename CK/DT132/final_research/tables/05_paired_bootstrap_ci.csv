@@ -1,0 +1,11 @@
+﻿comparison,metric,sampling_unit,n_items,n_boot,obs_diff,ci_95_low,ci_95_high,excludes_zero,note
+M1_Entropy_TOPSIS - S0_Baseline,mean_freshness_top100,top100_iocs_full_dataset,100,1000,-0.004171,-0.005509,-0.002932,True,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M1_Entropy_TOPSIS - S0_Baseline,mean_tag_count_top100,top100_iocs_full_dataset,100,1000,0.81,0.5,1.09025,True,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M1_Entropy_TOPSIS - S1_Balanced,mean_freshness_top100,top100_iocs_full_dataset,100,1000,0.00265,0.000506,0.004939,True,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M1_Entropy_TOPSIS - S1_Balanced,mean_tag_count_top100,top100_iocs_full_dataset,100,1000,-0.18,-0.4,0.06,False,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M2_Diversity_Cap2 - S0_Baseline,mean_freshness_top100,top100_iocs_full_dataset,100,1000,-0.01385,-0.017001,-0.010653,True,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M2_Diversity_Cap2 - S0_Baseline,mean_tag_count_top100,top100_iocs_full_dataset,100,1000,-0.08,-0.52025,0.34025,False,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M2_Diversity_Cap2 - S1_Balanced,mean_freshness_top100,top100_iocs_full_dataset,100,1000,-0.007029,-0.010575,-0.003379,True,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M2_Diversity_Cap2 - S1_Balanced,mean_tag_count_top100,top100_iocs_full_dataset,100,1000,-1.07,-1.44,-0.72,True,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M2_Diversity_Cap2 - M1_Entropy_TOPSIS,mean_freshness_top100,top100_iocs_full_dataset,100,1000,-0.009679,-0.012731,-0.00657,True,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.
+M2_Diversity_Cap2 - M1_Entropy_TOPSIS,mean_tag_count_top100,top100_iocs_full_dataset,100,1000,-0.89,-1.30025,-0.48,True,Bootstrap tren phan bo Top-K cua Full Dataset; co phu thuoc host trong Top-K.

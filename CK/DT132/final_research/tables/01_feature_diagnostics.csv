@@ -1,0 +1,6 @@
+﻿feature,count,missing_count,mean,std,min,max,nunique,is_near_constant
+freshness_score,72648,0,0.2394,0.315345,0.0,1.0,20214,False
+status_score,72648,0,0.510737,0.389913,0.2,1.0,2,False
+tags_score,72648,0,0.837101,0.297717,0.0,1.0,3,False
+has_last_online,72648,0,0.901498,0.297993,0.0,1.0,2,False
+provenance_score,72648,0,1.0,0.0,1.0,1.0,1,True

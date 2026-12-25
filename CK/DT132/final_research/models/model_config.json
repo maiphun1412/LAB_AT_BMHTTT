@@ -1,0 +1,195 @@
+{
+  "generated_utc": "2026-12-07T20:16:34.708608+00:00",
+  "snapshot_utc": "2026-10-09T17:02:07+00:00",
+  "split_strategy": "50/50 random split (seed=42); Entropy weights fitted ONLY on dev_split and frozen for evaluation",
+  "m1_feature_specs": {
+    "freshness_score": "benefit",
+    "status_score": "benefit",
+    "tags_score": "benefit",
+    "has_last_online": "benefit",
+    "provenance_score": "benefit"
+  },
+  "m1_entropy_fit_dev": {
+    "n_samples_fit": 36324,
+    "weights": {
+      "freshness_score": 0.43891679,
+      "status_score": 0.45885431,
+      "tags_score": 0.05252449,
+      "has_last_online": 0.04970441,
+      "provenance_score": 0.0
+    },
+    "entropies": {
+      "freshness_score": 0.91366439,
+      "status_score": 0.90974265,
+      "tags_score": 0.98966835,
+      "has_last_online": 0.99022306,
+      "provenance_score": 1.0
+    },
+    "divergences": {
+      "freshness_score": 0.08633561,
+      "status_score": 0.09025735,
+      "tags_score": 0.01033165,
+      "has_last_online": 0.00977694,
+      "provenance_score": 0.0
+    },
+    "details": [
+      {
+        "feature": "freshness_score",
+        "direction": "benefit",
+        "min": 0.0,
+        "max": 1.0,
+        "entropy_e_j": 0.913664,
+        "divergence_d_j": 0.086336,
+        "status": "active",
+        "weight_w_j": 0.438917
+      },
+      {
+        "feature": "status_score",
+        "direction": "benefit",
+        "min": 0.2,
+        "max": 1.0,
+        "entropy_e_j": 0.909743,
+        "divergence_d_j": 0.090257,
+        "status": "active",
+        "weight_w_j": 0.458854
+      },
+      {
+        "feature": "tags_score",
+        "direction": "benefit",
+        "min": 0.0,
+        "max": 1.0,
+        "entropy_e_j": 0.989668,
+        "divergence_d_j": 0.010332,
+        "status": "active",
+        "weight_w_j": 0.052524
+      },
+      {
+        "feature": "has_last_online",
+        "direction": "benefit",
+        "min": 0.0,
+        "max": 1.0,
+        "entropy_e_j": 0.990223,
+        "divergence_d_j": 0.009777,
+        "status": "active",
+        "weight_w_j": 0.049704
+      },
+      {
+        "feature": "provenance_score",
+        "direction": "benefit",
+        "min": 1.0,
+        "max": 1.0,
+        "entropy_e_j": 1.0,
+        "divergence_d_j": 0.0,
+        "status": "zero_variance",
+        "weight_w_j": 0.0
+      }
+    ]
+  },
+  "m1_entropy_fit_eval_check": {
+    "n_samples_fit": 36324,
+    "weights": {
+      "freshness_score": 0.43610366,
+      "status_score": 0.45873997,
+      "tags_score": 0.05423832,
+      "has_last_online": 0.05091805,
+      "provenance_score": 0.0
+    },
+    "entropies": {
+      "freshness_score": 0.91456854,
+      "status_score": 0.91013415,
+      "tags_score": 0.98937487,
+      "has_last_online": 0.9900253,
+      "provenance_score": 1.0
+    },
+    "divergences": {
+      "freshness_score": 0.08543146,
+      "status_score": 0.08986585,
+      "tags_score": 0.01062513,
+      "has_last_online": 0.0099747,
+      "provenance_score": 0.0
+    },
+    "details": [
+      {
+        "feature": "freshness_score",
+        "direction": "benefit",
+        "min": 0.0,
+        "max": 0.998969,
+        "entropy_e_j": 0.914569,
+        "divergence_d_j": 0.085431,
+        "status": "active",
+        "weight_w_j": 0.436104
+      },
+      {
+        "feature": "status_score",
+        "direction": "benefit",
+        "min": 0.2,
+        "max": 1.0,
+        "entropy_e_j": 0.910134,
+        "divergence_d_j": 0.089866,
+        "status": "active",
+        "weight_w_j": 0.45874
+      },
+      {
+        "feature": "tags_score",
+        "direction": "benefit",
+        "min": 0.0,
+        "max": 1.0,
+        "entropy_e_j": 0.989375,
+        "divergence_d_j": 0.010625,
+        "status": "active",
+        "weight_w_j": 0.054238
+      },
+      {
+        "feature": "has_last_online",
+        "direction": "benefit",
+        "min": 0.0,
+        "max": 1.0,
+        "entropy_e_j": 0.990025,
+        "divergence_d_j": 0.009975,
+        "status": "active",
+        "weight_w_j": 0.050918
+      },
+      {
+        "feature": "provenance_score",
+        "direction": "benefit",
+        "min": 1.0,
+        "max": 1.0,
+        "entropy_e_j": 1.0,
+        "divergence_d_j": 0.0,
+        "status": "zero_variance",
+        "weight_w_j": 0.0
+      }
+    ]
+  },
+  "m2_reranking": {
+    "rule": "Deterministic greedy capped reranking on M1 order",
+    "max_per_host": 2
+  },
+  "baseline_scenarios": {
+    "S0_Baseline": {
+      "freshness": 1.0,
+      "status": 0.0,
+      "tags": 0.0,
+      "provenance": 0.0
+    },
+    "S1_Balanced": {
+      "freshness": 0.5,
+      "status": 0.3,
+      "tags": 0.1,
+      "provenance": 0.1
+    },
+    "S2_FreshnessHeavy": {
+      "freshness": 0.7,
+      "status": 0.15,
+      "tags": 0.1,
+      "provenance": 0.05
+    },
+    "S3_MetadataHeavy": {
+      "freshness": 0.3,
+      "status": 0.4,
+      "tags": 0.2,
+      "provenance": 0.1
+    }
+  },
+  "freshness_half_life_days": 7.0
+}

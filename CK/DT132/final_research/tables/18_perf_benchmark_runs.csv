@@ -1,0 +1,144 @@
+﻿run_idx,run_type,stage_id,stage_label,cache_mode,wall_time_sec,cpu_time_sec,peak_traced_ram_mb,rss_before_mb,rss_after_mb,rss_delta_mb
+0,cold,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.344756,0.34375,31.02,105.27,134.14,28.86
+0,cold,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.393039,0.390625,40.85,134.14,170.41,36.27
+0,cold,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.948218,1.859375,69.72,170.41,211.02,40.61
+0,cold,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.715148,0.71875,21.88,194.71,214.53,19.82
+0,cold,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.022111,0.03125,5.27,211.43,212.12,0.68
+0,cold,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.072951,0.0625,33.84,212.12,227.72,15.6
+0,cold,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.073557,0.0625,33.84,227.72,241.59,13.87
+0,cold,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.108388,0.109375,52.7,241.59,256.02,14.44
+0,cold,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.206452,0.21875,40.07,256.02,274.48,18.46
+0,cold,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.461348,0.453125,52.7,212.12,274.48,62.36
+0,cold,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.113049,1.09375,59.5,274.48,290.32,15.83
+0,cold,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.491581,3.40625,69.72,105.27,274.48,169.21
+0,cold,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.591646,1.59375,52.7,134.14,274.48,140.34
+1,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.279276,0.28125,31.01,179.89,195.37,15.48
+1,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.401003,0.390625,40.85,195.37,232.64,37.27
+1,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.73872,1.71875,69.7,232.64,271.71,39.07
+1,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.703017,0.640625,21.88,255.6,273.4,17.8
+1,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.022043,0.03125,5.27,273.4,277.29,3.89
+1,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.074531,0.0625,33.84,277.29,287.82,10.54
+1,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.071316,0.078125,33.84,287.82,301.12,13.3
+1,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.100229,0.078125,52.7,301.12,314.43,13.31
+1,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.198716,0.1875,40.07,314.43,333.57,19.14
+1,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.444792,0.40625,52.7,277.29,333.57,56.28
+1,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.113823,1.015625,59.5,333.57,349.02,15.45
+1,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.187848,3.078125,69.7,179.89,333.57,153.68
+1,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.570855,1.46875,52.7,195.37,333.57,138.2
+2,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.397968,0.328125,30.99,202.65,208.1,5.45
+2,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.647636,0.625,40.84,208.1,235.76,27.66
+2,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,2.707607,2.296875,69.67,235.76,273.65,37.89
+2,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.815124,0.765625,21.86,258.36,279.38,21.03
+2,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.023973,0.03125,5.27,279.38,281.64,2.26
+2,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.092643,0.078125,33.84,281.64,288.32,6.68
+2,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.10449,0.09375,33.84,288.32,302.73,14.41
+2,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.126921,0.125,52.7,302.73,315.5,12.77
+2,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.247351,0.234375,40.07,315.5,337.81,22.31
+2,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.571405,0.53125,52.7,281.64,337.81,56.17
+2,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.630537,1.421875,59.5,337.81,353.42,15.61
+2,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,4.516077,3.953125,69.67,202.65,337.81,135.16
+2,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,2.058138,1.953125,52.7,208.1,337.81,129.71
+3,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.3781,0.375,30.99,218.65,222.32,3.67
+3,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.464575,0.46875,40.84,222.32,235.72,13.4
+3,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.877227,1.828125,69.66,235.72,276.93,41.21
+3,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.70531,0.703125,21.86,256.76,279.66,22.91
+3,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.02358,0.015625,5.27,279.66,281.97,2.3
+3,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.073794,0.078125,33.84,281.97,289.78,7.81
+3,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.075988,0.0625,33.84,289.78,304.2,14.42
+3,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.111199,0.109375,52.7,304.2,315.31,11.11
+3,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.214576,0.203125,40.07,315.31,337.29,21.98
+3,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.475557,0.453125,52.7,281.97,337.29,55.32
+3,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.246348,1.140625,59.5,337.29,353.89,16.61
+3,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.459774,3.375,69.66,218.65,337.29,118.64
+3,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.669022,1.640625,52.7,222.32,337.29,114.97
+4,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.326922,0.3125,30.99,228.79,235.12,6.34
+4,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.411832,0.375,40.84,235.12,240.97,5.85
+4,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,2.011527,1.953125,69.67,240.97,272.5,31.53
+4,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.796348,0.75,21.86,261.48,284.07,22.6
+4,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.023085,0.015625,5.27,284.07,286.68,2.61
+4,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.078481,0.078125,33.84,286.68,303.13,16.45
+4,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.079098,0.078125,33.84,303.13,316.99,13.86
+4,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.11534,0.109375,52.7,316.99,330.6,13.61
+4,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.239058,0.203125,40.07,330.6,341.37,10.77
+4,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.511977,0.46875,52.7,286.68,341.37,54.69
+4,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.222807,1.140625,59.49,341.37,354.94,13.57
+4,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.669859,3.5,69.67,228.79,341.37,112.58
+4,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.743242,1.609375,52.7,235.12,341.37,106.25
+5,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.352189,0.328125,30.99,235.9,242.07,6.16
+5,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.451396,0.453125,40.84,242.07,248.14,6.07
+5,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.806887,1.65625,69.66,248.14,275.16,27.02
+5,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.692063,0.65625,21.86,260.29,283.33,23.04
+5,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.024454,0.03125,5.27,283.33,284.45,1.12
+5,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.072294,0.078125,33.84,284.45,302.71,18.26
+5,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.076433,0.078125,33.84,302.71,310.78,8.07
+5,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.099863,0.109375,52.7,310.78,330.35,19.57
+5,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.212624,0.203125,40.07,330.35,342.15,11.8
+5,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.461214,0.46875,52.7,284.45,342.15,57.7
+5,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.102517,1.046875,59.5,342.15,354.87,12.71
+5,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.336807,3.140625,69.66,235.9,342.15,106.25
+5,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.629127,1.609375,52.7,242.07,342.15,100.08
+6,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.291226,0.28125,30.99,237.64,243.52,5.88
+6,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.406697,0.375,40.84,243.52,249.68,6.16
+6,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.810288,1.75,69.66,249.68,274.56,24.88
+6,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.687235,0.609375,21.86,260.51,283.09,22.58
+6,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.021619,0.015625,5.27,283.09,285.18,2.08
+6,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.071575,0.078125,33.84,285.18,302.04,16.87
+6,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.075524,0.078125,33.84,302.04,315.94,13.89
+6,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.100607,0.109375,52.7,315.94,331.84,15.9
+6,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.202539,0.15625,40.07,331.84,349.64,17.8
+6,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.450245,0.421875,52.7,285.18,349.64,64.46
+6,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.103336,1.015625,59.5,349.64,353.5,3.86
+6,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.260613,3.078125,69.66,237.64,349.64,112.0
+6,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.565796,1.421875,52.7,243.52,349.64,106.12
+7,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.289836,0.28125,30.99,238.71,245.08,6.37
+7,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.398511,0.375,40.84,245.08,251.02,5.94
+7,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.793261,1.75,69.66,251.02,276.09,25.07
+7,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.691776,0.671875,21.86,262.28,285.53,23.25
+7,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.021979,0.015625,5.27,285.53,285.86,0.33
+7,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.075275,0.0625,33.84,285.86,302.77,16.91
+7,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.075176,0.0625,33.84,302.77,316.61,13.84
+7,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.101267,0.09375,52.7,316.61,332.85,16.24
+7,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.22348,0.203125,40.07,332.85,349.48,16.63
+7,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.475198,0.421875,52.7,285.86,349.48,63.62
+7,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.101861,1.078125,59.5,349.48,368.87,19.39
+7,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.27205,3.140625,69.66,238.71,349.48,110.77
+7,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.587464,1.484375,52.7,245.08,349.48,104.4
+8,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.288896,0.296875,30.99,238.77,265.62,26.84
+8,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.403928,0.375,40.84,265.62,273.25,7.63
+8,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.789738,1.609375,69.66,273.25,273.46,0.22
+8,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.69485,0.578125,21.86,263.99,284.73,20.74
+8,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.024265,0.03125,5.27,284.73,285.3,0.57
+8,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.076963,0.0625,33.84,285.3,303.5,18.2
+8,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.075458,0.0625,33.84,303.5,315.18,11.69
+8,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.102407,0.09375,52.7,315.18,331.21,16.03
+8,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.203952,0.1875,40.07,331.21,349.3,18.09
+8,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.45878,0.40625,52.7,285.3,349.3,64.0
+8,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.087553,0.9375,59.49,349.3,366.26,16.96
+8,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.256529,2.921875,69.66,238.77,349.3,110.53
+8,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.581823,1.390625,52.7,265.62,349.3,83.68
+9,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.285583,0.265625,30.99,238.87,269.19,30.32
+9,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.405276,0.359375,40.84,269.19,276.32,7.12
+9,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.856356,1.734375,69.66,276.32,293.8,17.48
+9,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.790452,0.75,21.86,286.78,295.41,8.63
+9,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.025789,0.015625,5.27,295.41,295.59,0.18
+9,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.082455,0.078125,33.84,295.59,308.23,12.64
+9,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.077626,0.078125,33.84,308.23,322.1,13.87
+9,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.122139,0.109375,52.7,322.1,337.66,15.56
+9,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.203709,0.171875,40.07,337.66,353.1,15.44
+9,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.485929,0.4375,52.7,295.59,353.1,57.51
+9,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.103144,1.109375,59.49,353.1,355.71,2.61
+9,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.444109,3.203125,69.66,238.87,353.1,114.23
+9,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.707446,1.5625,52.7,269.19,353.1,83.91
+10,warm,1a_read_raw_csv,1a. Đọc dữ liệu CSV gốc (urlhaus_raw.csv),no_cache,0.263734,0.25,30.99,239.58,243.73,4.15
+10,warm,1b_read_clean_csv,1b. Đọc CSV sạch đã tiền xử lý (urlhaus_clean.csv),disk_clean_cache,0.4089,0.421875,40.84,243.73,250.51,6.79
+10,warm,2_preprocess_validate,2. Tiền xử lý & kiểm tra dữ liệu (72.648 IOC),no_cache,1.840314,1.796875,69.66,250.51,294.48,43.97
+10,warm,3_extract_5_features,3. Trích xuất 5 đặc trưng (72.648 IOC),no_cache,0.726443,0.734375,21.86,287.83,296.77,8.94
+10,warm,4_fit_entropy_dev,4. Fit Shannon Entropy trên dev (36.324 IOC),cached_features,0.022708,0.015625,5.27,296.77,296.98,0.21
+10,warm,5a_S0_cached,5a. S0_Baseline (rank trên features đã cache),cached_features,0.077902,0.078125,33.84,296.98,308.15,11.17
+10,warm,5b_S1_cached,5b. S1_Balanced (rank trên features đã cache),cached_features,0.081945,0.078125,33.84,308.15,321.93,13.78
+10,warm,5c_M1_cached,"5c. M1_Entropy_TOPSIS (TOPSIS + sort, cached features)",cached_features,0.103238,0.109375,52.7,321.93,336.36,14.43
+10,warm,5d_M2_rerank_only,5d. M2_Diversity_Cap2 (chỉ rerank từ M1),cached_features,0.215088,0.21875,40.07,336.36,350.8,14.45
+10,warm,5_all_models_cached,5. Tổng S0+S1+M1+M2 (features đã cache),cached_features,0.478173,0.484375,52.7,296.98,350.8,53.82
+10,warm,5e_M2_no_cache,5e. M2 độc lập không cache (score + TOPSIS + rerank),no_cache,1.169582,1.15625,59.5,350.8,368.22,17.42
+10,warm,6a_e2e_from_raw,6a. Tổng End-to-End (từ urlhaus_raw.csv -> S0/S1/M1/M2),no_cache,3.331372,3.28125,69.66,239.58,350.8,111.22
+10,warm,6b_e2e_from_clean,6b. Tổng End-to-End (từ urlhaus_clean.csv -> S0/S1/M1/M2),disk_clean_cache,1.636224,1.65625,52.7,243.73,350.8,107.07

@@ -1,0 +1,7 @@
+﻿metric,value,note
+total_audit_sample,100,Stratified 100 IOC sample
+verified_supported,92,Independent passive evidence confirms malicious
+verified_contradicted,0,Independent passive evidence contradicts
+inconclusive_pending,8,Pending lookup or not found (never treated as benign)
+precision_sample,1.0,Estimated from 92 resolved IOCs (min_resolved=30).
+false_positive_rate_sample,0.0,Estimated from 92 resolved IOCs (min_resolved=30).

@@ -1,0 +1,77 @@
+{
+  "project": "DT132 - Danh gia chat luong Threat Feed (URLhaus) theo Freshness & Actionability",
+  "source_file": "D:\\Mechamhoc\\LAB_AT_BMHTTT\\CK\\DT132\\data\\urlhaus_raw.csv",
+  "sha256": "30933ca26162a06f40afc66fe51f45a5003b599b01e9d5d5907f198c992c0f7a",
+  "header_metadata": {
+    "source_name": "abuse.ch URLhaus Database Dump (CSV)                         #",
+    "snapshot_updated_utc_raw": "2026-10-09 17:02:07",
+    "snapshot_updated_utc_iso": "2026-10-09T17:02:07+00:00",
+    "terms_reference": "https://urlhaus.abuse.ch/api/                  #",
+    "header_line_count": 9
+  },
+  "snapshot_utc": "2026-10-09T17:02:07+00:00",
+  "run_timestamp_utc": "2026-11-22T16:09:37.731568+00:00",
+  "schema": {
+    "expected_columns": [
+      "id",
+      "dateadded",
+      "url",
+      "url_status",
+      "last_online",
+      "threat",
+      "tags",
+      "urlhaus_link",
+      "reporter"
+    ],
+    "actual_columns": [
+      "id",
+      "dateadded",
+      "url",
+      "url_status",
+      "last_online",
+      "threat",
+      "tags",
+      "urlhaus_link",
+      "reporter"
+    ],
+    "missing_columns": [],
+    "extra_columns": []
+  },
+  "counts": {
+    "raw_rows": 72648,
+    "clean_rows": 72648,
+    "dropped_invalid_rows": 0,
+    "dropped_exact_duplicate_urls": 0,
+    "duplicate_id_rows": 0,
+    "duplicate_exact_url_rows": 0,
+    "anomaly_rows": 959,
+    "unique_hosts_observed": 18340
+  },
+  "missing_or_none": {
+    "id": 0,
+    "dateadded": 0,
+    "url": 0,
+    "url_status": 0,
+    "last_online": 7156,
+    "threat": 0,
+    "tags": 6881,
+    "urlhaus_link": 0,
+    "reporter": 0
+  },
+  "timestamp_anomalies": {
+    "invalid_dateadded": 0,
+    "invalid_last_online": 0,
+    "dateadded_after_snapshot": 0,
+    "last_online_after_snapshot": 950,
+    "last_online_before_dateadded": 0
+  },
+  "status_distribution_clean": {
+    "offline": 44430,
+    "online": 28218
+  },
+  "notes": [
+    "Du lieu xu ly hoan toan offline, khong truy cap URL IOC.",
+    "Khong gop cac URL khac path/port chi vi cung host.",
+    "Trang thai online/offline thuoc thoi diem snapshot 2026-10-09 UTC, khong phai hien tai."
+  ]
+}
